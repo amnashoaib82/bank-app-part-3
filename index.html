@@ -1,0 +1,136 @@
+<html>
+
+<head>
+    
+    <title>meezu Bank App</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff5f9;
+            color: #444;
+        }
+
+        header {
+            background-color: #ffb6c1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 50px;
+            height: 50px;
+            background-color: #ffe3ec;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            margin-right: 15px;
+        }
+
+        .username {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .balance-box {
+            background-color: #ffeef4;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .buttons button {
+            width: 100%;
+            margin: 8px 0;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #ffadc1;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .buttons button:hover {
+            background-color: #ff91ab;
+        }
+
+        .history {
+            margin-top: 30px;
+        }
+
+        .history h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            padding: 10px;
+            background-color: #fff0f5;
+            margin-bottom: 8px;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>Meezu Bank App</header>
+
+    <div class="container">
+        <div class="profile">
+            <div class="avatar">🐰</div>
+            <div class="username">Hello, Amna!</div>
+        </div>
+
+        <div class="balance-box">
+            💰 Balance: $1,200.00
+        </div>
+
+        <div class="buttons">
+            <button onclick="alert('Deposit clicked!')">➕ Deposit</button>
+            <button onclick="alert('Withdraw clicked!')">➖ Withdraw</button>
+            <button onclick="alert('Transfer clicked!')">🔁 Transfer</button>
+        </div>
+
+        <div class="history">
+            <h3>📜 Recent Transactions</h3>
+            <ul>
+                <li>+ $300 — Salary 💼</li>
+                <li>- $50 — Snacks 🍪</li>
+                <li>- $120 — Shopping 🛍️</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+</html>
